@@ -1,0 +1,78 @@
+.absences-table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.absences-table {
+  white-space: nowrap;
+}
+
+.absences-table .day-header {
+  padding: 8px 4px;
+  font-size: 12px;
+  text-align: center;
+  width: 50px;
+}
+
+.student-name {
+  min-width: 200px;
+  font-weight: 500;
+}
+
+.absence-cell {
+  padding: 4px 2px;
+  text-align: center;
+  width: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.reason-select {
+  width: 40px;
+  padding: 4px 2px;
+  border: none;
+  background-color: transparent;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.reason-select:focus {
+  outline: none;
+  box-shadow: inset 0 0 3px rgba(37, 99, 235, 0.3);
+}
+
+.total-cell {
+  font-weight: 600;
+  text-align: center;
+  background-color: var(--light-gray);
+}
+
+.legend {
+  background-color: var(--light-gray);
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.legend h4 {
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.legend ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.legend li {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.legend strong {
+  color: var(--text-primary);
+}

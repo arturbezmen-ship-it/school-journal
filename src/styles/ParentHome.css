@@ -1,0 +1,80 @@
+.parent-home {
+  width: 100%;
+}
+
+.student-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  margin-bottom: 20px;
+}
+
+.student-card h2 {
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.student-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.info-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.info-row .label {
+  font-weight: 600;
+  min-width: 120px;
+  color: var(--text-secondary);
+}
+
+.info-row .value {
+  color: var(--text-primary);
+}
+
+.student-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid var(--border-color);
+}
+
+.grades-table {
+  overflow-x: auto;
+}
+
+.grade-cell {
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 16px;
+}
+
+.remarks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.remark-item {
+  background-color: var(--light-gray);
+  padding: 12px;
+  border-radius: 4px;
+  border-left: 4px solid var(--primary-color);
+}
+
+.remark-date {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.remark-text {
+  color: var(--text-primary);
+  line-height: 1.5;
+}
